@@ -9,7 +9,7 @@
 | [`embedded/`](embedded/) | AT32 / STM32 / GD32 等 Cortex-M 单板与主从双板嵌入式项目 | 4 层硬件无关架构模板、5 大工程模式、PC 回放 + Keil 一键验收规范、嵌入式 `AGENTS.md` 模板 |
 | [`robot/`](robot/) | 机器人上下位机协同、ROS2 / 运控 / 导航 / 感知项目 | 感知-决策-规划-控制-硬件桥分层架构、仿真先行与实机安全红线、机器人 `AGENTS.md` 模板 |
 | [`host-tools/`](host-tools/) | 上位机监控、串口/Modbus/CAN 调试脚本、自动化测试与报表生成 | PC 回放与测试脚手架规范、日志留存规范、上位机 `AGENTS.md` 模板 |
-| [`hardware/`](hardware/) | 原理图评审、BOM 核对、测试工装 PCB 打样与实板联调 | 硬件联调核对清单、测试工装设计铁律、安全操作规范 |
+| [`hardware/`](hardware/) | 原理图设计、4 层紧凑 PCB 制作、嘉立创官方 CLI 自动化绘图、BOM 归一与实板联调 | 硬件 `AGENTS.md`（原理图/PCB/CLI 分块）、原理图与 PCB 排版模版、`lceda-pro` CLI 避坑手册、联调与工装核对清单 |
 | [`templates/`](templates/) | 任意工程项目通用过程文档 | `HANDOFF.template.md`（交接）、`ACCEPTANCE.template.md`（验收清单）、`DEBUG_POSTMORTEM.template.md`（排障复盘） |
 
 ## 新项目快速套用（3 步）

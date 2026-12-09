@@ -1,6 +1,17 @@
-# 硬件联调与测试工装设计规范
+# 硬件原理图、PCB 与联调工装设计规范
 
-沉淀自实板联调、高压防漏电测试工装 PCB 打样及现场排障经验，适用于嵌入式与机器人硬件原型评审、工装制作和首板点亮。
+沉淀自多套嵌入式/工控板卡原理图设计、4 层紧凑 PCB 打样、嘉立创官方 CLI 自动化绘图及实板联调排障经验。
+
+## 本目录文档索引
+
+| 文档 | 用途 |
+| :--- | :--- |
+| [`AGENTS.md`](AGENTS.md) | 通用硬件多 Agent 协作模板（严格分块：**原理图规则** / **PCB 规则** / **嘉立创 CLI 规范**） |
+| [`SCHEMATIC-STYLE-TEMPLATE.md`](SCHEMATIC-STYLE-TEMPLATE.md) | 原理图紧凑排版、直连优先、串联器件横放、极简 BOM 归一与 0-DRC 规范 |
+| [`PCB-STYLE-TEMPLATE.md`](PCB-STYLE-TEMPLATE.md) | 4 层紧凑 PCB 叠层、同区成束走线、极简少过孔、无 90° 直角/锯齿线与嘉立创经济型 DFM 规范 |
+| [`LCEDA-CLI-GUIDE.md`](LCEDA-CLI-GUIDE.md) | 嘉立创 EDA 专业版官方 CLI（`lceda-pro`）PowerShell 调用、重铺铜验 DRC 与避坑手册 |
+
+---
 
 ## 一、首板点亮与硬件核对清单
 
