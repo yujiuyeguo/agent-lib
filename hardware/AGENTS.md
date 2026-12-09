@@ -70,7 +70,7 @@
    - **CAN / RS-485**：差分对紧耦合对称，紧靠板边端子与独立 `120Ω` 终端跳线。
 5. **防呆丝印与零错误验收门禁**：
    - 所有对外排针标**逐脚信号简称**（方便杜邦线盲插），关键跳线/开关/极性件标明挡位、限值与极性；丝印字高 `≥ 0.8 mm`（线宽 `≥ 0.15 mm`）。
-   - 最终交付必须独立报告：**PCB DRC = 0 错误、Unrouted Nets = 0、Silkscreen-to-Pad Overlap = 0**，并附全套 Gerber / BOM / CPL 与分层高清审阅图。
+   - 最终交付必须独立报告：**PCB DRC = 0 错误、Unrouted Nets = 0、Silkscreen-to-Pad Overlap = 0**，并附全套 Gerber / BOM / CPL 与分层高清审阅图；**正式投板前必须将 Gerber（及 SMT 时的 BOM/CPL）导入「嘉立创 DFM」执行一键可制造性分析，确认 0 红灯隐患后再下单**。
 
 ---
 
